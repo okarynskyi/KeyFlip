@@ -1,4 +1,6 @@
 build/
+promo/*
+!promo/KeyFlip_Promo_9x16.mp4
 *.exe
 *.obj
 *.o

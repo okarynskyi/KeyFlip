@@ -14,6 +14,8 @@
     <img src="https://img.shields.io/badge/Offline-100%25%20Private-10B981?style=flat-square" alt="100% Offline" />
     <img src="https://img.shields.io/badge/License-MIT-22C55E?style=flat-square" alt="MIT License" />
   </p>
+
+  <p>🎬 <a href="promo/KeyFlip_Promo_9x16.mp4"><b>Watch short video guide (37s, Ukrainian)</b></a></p>
 </div>
 
 ---
